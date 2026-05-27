@@ -1,0 +1,28 @@
+[
+  {
+    "id": 1779898959442,
+    "originalName": "2nd carausal.PNG",
+    "fileName": "1779898958677-2nd carausal.PNG",
+    "imageUrl": "http://localhost:5000/uploads/accepted/1779898958677-2nd carausal.PNG",
+    "mimeType": "image/png",
+    "size": 791701,
+    "width": 1920,
+    "height": 903,
+    "hash": "0000fd80f66fe66fffffc007c007c007c007c007c007fffffffe2f3e230e230e",
+    "status": "ACCEPTED",
+    "createdAt": "2026-05-27T16:22:39.443Z"
+  },
+  {
+    "id": 1779898961823,
+    "originalName": "avinas.jpg",
+    "fileName": "1779898958729-avinas.jpg",
+    "imageUrl": "http://localhost:5000/uploads/accepted/1779898958729-avinas.jpg",
+    "mimeType": "image/jpeg",
+    "size": 2323720,
+    "width": 3198,
+    "height": 4133,
+    "hash": "c4fd483d601fa01f000ff00f701f3f1f37df0387f800f8e0ffe0ffc0f300f000",
+    "status": "ACCEPTED",
+    "createdAt": "2026-05-27T16:22:41.823Z"
+  }
+]
